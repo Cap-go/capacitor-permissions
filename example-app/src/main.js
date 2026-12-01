@@ -2,7 +2,10 @@ import './style.css';
 
 import { Capacitor } from '@capacitor/core';
 import { Permissions } from '@capgo/capacitor-permissions';
-import { CapacitorUpdater } from '@capgo/capacitor-updater';
+// @capgo/capacitor-updater has no Capacitor 9 release yet. No-op stand-in for the example app until it does.
+const CapacitorUpdater = {
+  notifyAppReady: async () => undefined,
+};
 
 /** Every `PermissionName` supported by the plugin API. */
 const ALL_PERMISSIONS = [
