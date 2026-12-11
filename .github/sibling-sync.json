@@ -1,0 +1,30 @@
+{
+  "selfRepo": "Cap-go/capacitor-permissions",
+  "selfPlugin": "@capgo/capacitor-permissions",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-native-settings",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-native-settings",
+      "role": "parent",
+      "sharedScope": [
+        "Opening app and notification settings screens on iOS and Android"
+      ],
+      "outOfScope": [],
+      "lastReviewedPeerSha": "13a803abae4b71e3f76cb0fb2d56bd6091993274",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    },
+    {
+      "peerRepo": "Cap-go/capacitor-app-tracking-transparency",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-app-tracking-transparency",
+      "role": "parent",
+      "sharedScope": [
+        "iOS App Tracking Transparency (ATTrackingManager) status check and authorization request"
+      ],
+      "outOfScope": [],
+      "lastReviewedPeerSha": "6bbfb04b393c6fa5c8c9a55ee600ca584f06c76b",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}
