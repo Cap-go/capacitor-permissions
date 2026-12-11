@@ -206,8 +206,6 @@ bun install
 bun run start
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -225,6 +223,8 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/capacitor-facebook-analytics`](https://github.com/Cap-go/capacitor-facebook-analytics) ([docs](https://capgo.app/docs/plugins/facebook-analytics/)) — Sets Meta/Facebook Advertiser Tracking Enabled flag (`enableAdvertiserTracking` / `disableAdvertiserTracking`) based on ATT consent. Pair with `capacitor-app-tracking-transparency` or `capacitor-permissions` to request iOS ATT before enabling Meta advertiser tracking.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
