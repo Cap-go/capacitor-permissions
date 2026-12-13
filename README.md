@@ -221,7 +221,6 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/capacitor-native-settings`](https://github.com/Cap-go/capacitor-native-settings) ([docs](https://capgo.app/docs/plugins/native-settings/)) — `capacitor-permissions` includes `openSettings` for app/notification settings; use `capacitor-native-settings` for 50+ specific Android/iOS settings screens.
 - [`@capgo/capacitor-admob`](https://github.com/Cap-go/capacitor-admob) ([docs](https://capgo.app/docs/plugins/admob/)) — Includes `trackingAuthorizationStatus()` and `requestTrackingAuthorization()` alongside full AdMob banner/interstitial/rewarded ad APIs. Use `capacitor-app-tracking-transparency` if you need iOS ATT without bundling Google Mobile Ads / AdMob SDK.
 - [`@capgo/capacitor-facebook-analytics`](https://github.com/Cap-go/capacitor-facebook-analytics) ([docs](https://capgo.app/docs/plugins/facebook-analytics/)) — Sets Meta/Facebook Advertiser Tracking Enabled flag (`enableAdvertiserTracking` / `disableAdvertiserTracking`) based on ATT consent. Pair with `capacitor-app-tracking-transparency` or `capacitor-permissions` to request iOS ATT before enabling Meta advertiser tracking.
-
 <!-- capgo-related-plugins:end -->
 
 ## API
